@@ -22,24 +22,24 @@ Each case includes its physical formulation, mathematical derivation, numerical 
 
 The starting point is the time-independent Schrödinger equation:
 
-\[
+$$
 -\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2}
-+V(x)\psi(x)=E\psi(x).
-\]
++V(x)\psi(x)=E\psi(x)
+$$
 
 The second spatial derivative is approximated using the central finite-difference scheme:
 
-\[
+$$
 \frac{d^2\psi_i}{dx^2}
 \approx
-\frac{\psi_{i+1}-2\psi_i+\psi_{i-1}}{\Delta x^2}.
-\]
+\frac{\psi_{i+1}-2\psi_i+\psi_{i-1}}{\Delta x^2}
+$$
 
 This approximation transforms the differential equation into a discrete matrix eigenvalue problem:
 
-\[
-H\boldsymbol{\psi}=E\boldsymbol{\psi}.
-\]
+$$
+H\boldsymbol{\psi}=E\boldsymbol{\psi}
+$$
 
 The Hamiltonian is represented by a tridiagonal matrix, whose diagonal elements describe the local kinetic and potential contributions, while the off-diagonal elements describe the coupling between neighboring grid points.
 
@@ -51,13 +51,13 @@ The eigenvalue problem is solved numerically using Python and SciPy.
 
 A particle encounters a sudden change in potential energy:
 
-\[
+$$
 V(x)=
 \begin{cases}
 0, & x<0,\\
 V_0, & x\geq 0.
 \end{cases}
-\]
+$$
 
 The problem introduces the behavior of quantum wavefunctions across an abrupt potential discontinuity.
 
@@ -70,14 +70,14 @@ The problem introduces the behavior of quantum wavefunctions across an abrupt po
 
 A finite potential barrier is introduced:
 
-\[
+$$
 V(x)=
 \begin{cases}
 0, & x<0,\\
 V_0, & 0\leq x\leq a,\\
 0, & x>a.
 \end{cases}
-\]
+$$
 
 This configuration provides a framework for investigating quantum confinement and the behavior of wavefunctions in the presence of a finite barrier.
 
@@ -90,13 +90,13 @@ This configuration provides a framework for investigating quantum confinement an
 
 The infinite square well confines a particle within a finite region:
 
-\[
+$$
 V(x)=
 \begin{cases}
 0, & 0\leq x\leq L,\\
 \infty, & \text{otherwise}.
 \end{cases}
-\]
+$$
 
 This case provides an important benchmark because its analytical energy eigenvalues and eigenfunctions are known exactly.
 
@@ -110,9 +110,9 @@ This case provides an important benchmark because its analytical energy eigenval
 
 The harmonic oscillator is described by the quadratic potential:
 
-\[
-V(x)=\frac{1}{2}m\omega^2x^2.
-\]
+$$
+V(x)=\frac{1}{2}m\omega^2x^2
+$$
 
 It is one of the fundamental models in quantum mechanics and provides a useful test of numerical eigenvalue methods.
 
@@ -126,9 +126,9 @@ It is one of the fundamental models in quantum mechanics and provides a useful t
 
 A periodic potential satisfies:
 
-\[
-V(x+a)=V(x),
-\]
+$$
+V(x+a)=V(x)
+$$
 
 where \(a\) is the lattice period.
 
